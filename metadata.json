@@ -1,0 +1,8 @@
+{
+  "name": "Aurelia Estates",
+  "description": "International luxury real estate brokerage showcasing architectural penthouses, coastal villas, alpine chalets, interactive Google Maps discovery, and private concierge services.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
